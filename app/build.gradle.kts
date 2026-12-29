@@ -90,7 +90,7 @@ dependencies {
 
     implementation("org.commonmark:commonmark:0.30.0")
     implementation("org.commonmark:commonmark-ext-gfm-tables:0.30.0")
-    implementation("org.commonmark:commonmark-ext-gfm-strikethrough:0.30.0")
+    implementation("org.commonmark:commonmark-ext-gfm-strikethrough:0.33.0")
 
     testImplementation("junit:junit:4.13.2")
     testImplementation("org.json:json:20240303")
